@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    padding:0;
+}
+.bgContainer{
+    height:100vh;
+    width:100vw;
+    background-color:white;
+}
+.navContainer{
+    height:30px;
+    width:100%;
+    background-color:lightslategray;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+}
+.iconContainer{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+.iconHeading{
+    padding-left:8px;
+    font-family:"Roboto";
+    font-size:14px;
+    color:blue;
+}
+.pagesContainer{
+    list-style-type:none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.nav_li{
+    font-size:14px;
+    color:white;
+    font-family:"Roboto";
+    margin-right:8px;
+}
+
